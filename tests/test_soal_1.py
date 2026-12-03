@@ -2,7 +2,7 @@ import pytest
 
 from helpers import fail, find_number, run_program
 
-FOLDER = "soal_2_average_until_zero"
+FOLDER = "soal_1_average_until_zero"
 
 
 @pytest.mark.parametrize(

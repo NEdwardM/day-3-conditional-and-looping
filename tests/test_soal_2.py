@@ -2,7 +2,7 @@ import pytest
 
 from helpers import fail, last_number, run_program
 
-FOLDER = "soal_4_sum_of_primes"
+FOLDER = "soal_2_sum_of_primes"
 
 INVALID = "range not valid"
 
