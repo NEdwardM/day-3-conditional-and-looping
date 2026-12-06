@@ -16,16 +16,18 @@ s_urut = sorted(s)
 
 jumlah = len(s_urut)
 
-median = int(jumlah/2)
-median1 = int(median + 1)
-
-if jumlah % 2 == 0:
+if jumlah == 0:
+    print("")
+elif jumlah % 2 == 0:
     # print(median, median1)
-    print(s_urut[median], s_urut[median1])
+    median = int(jumlah/2)
+    median1 = int(median + 1)
+    print(s_urut[median],end="")
+    print(s_urut[median1])
 #   print(s_urut[median], s_urut[median1])
-
 else:
-    median = jumlah/2
+    median = int(jumlah/2)
+    median1 = int(median + 1)
     # print(int(median1))
     print(s_urut[median1])
 #   print(s_urut[median])
