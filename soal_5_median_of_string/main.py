@@ -21,15 +21,15 @@ if jumlah == 0:
 elif jumlah % 2 == 0:
     # print(median, median1)
     median = int(jumlah/2)
-    median1 = int(median + 1)
-    print(s_urut[median],end="")
-    print(s_urut[median1])
+    median1 = int(median - 1)
+    print(s_urut[median1],end="")
+    print(s_urut[median])
 #   print(s_urut[median], s_urut[median1])
-else:
-    median = int(jumlah/2)
-    median1 = int(median + 1)
+elif jumlah % 2 != 0:
+    median = int((jumlah - 1)/2)
+    # median1 = int(median + 1)
     # print(int(median1))
-    print(s_urut[median1])
+    print(s_urut[median])
 #   print(s_urut[median])
 
 
