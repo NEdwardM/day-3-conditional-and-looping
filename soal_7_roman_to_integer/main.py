@@ -12,12 +12,26 @@ ROMAN_VALUES = {
     "M": 1000,
 }
 
+s = "III"
+pos = len(s)
+
+total = 0
 
 def roman_to_int(s):
-    """
-    s      : string angka Romawi yang valid (nilai 1 sampai 3999)
-    return : bilangan bulat (int)
-    """
-    # TODO: gunakan ROMAN_VALUES di atas.
-    #       Jangan membuat kamus baru atau menyalinnya di dalam fungsi ini.
-    pass
+  global total
+  for i in range(pos-1):
+    if s[i] != s[i+1]:
+      if ROMAN_VALUES[s[i]]<ROMAN_VALUES[s[i+1]]:
+        total = total - ROMAN_VALUES[s[i]]
+        # print(total)
+      else:
+        total = total + ROMAN_VALUES[s[i]]
+        # print(total)
+    else:
+      total = total + ROMAN_VALUES[s[i]]
+      # print(total)
+  total = total + ROMAN_VALUES[s[-1]]
+  # print(total)
+
+roman_to_int(s)
+print(total)
