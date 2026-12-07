@@ -1,0 +1,8 @@
+2026-12-01 10:00:01 | INFO | Server started
+2026-12-01 10:05:10 | WARNING | Disk usage at 85%
+2026-12-01 10:15:32 | ERROR | Database timeout
+this line is broken
+
+2026-12-01 10:20:00 | DEBUG | Verbose message
+2026-12-01 10:21:00 | INFO | User login | user=alice
+2026-12-01 10:30:45 | ERROR | Payment failed | order=1234
