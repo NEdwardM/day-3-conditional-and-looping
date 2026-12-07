@@ -12,7 +12,8 @@ ROMAN_VALUES = {
     "M": 1000,
 }
 
-s = "III"
+# s = "III"
+s = str(input())
 pos = len(s)
 
 total = 0
