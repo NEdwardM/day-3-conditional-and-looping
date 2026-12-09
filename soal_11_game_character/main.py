@@ -18,8 +18,6 @@ class Character:
         """Kembalikan True jika hp lebih dari 0, selain itu False."""
         if self.hp >0:
             return True
-        else:
-            return False
 
     def take_damage(self, amount):
         """Kurangi hp. hp tidak boleh di bawah 0. amount <= 0 diabaikan."""
