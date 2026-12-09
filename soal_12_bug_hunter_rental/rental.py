@@ -43,9 +43,8 @@ class Vehicle:
         Jika gagal, return False dan tidak ada yang berubah.
         """
         if self.is_rented or days <= 0:
-            is_rented = True
             return False
-            
+        self.is_rented = True    
         self.total_rental_days += days
         return True
 
@@ -58,7 +57,7 @@ class Vehicle:
         if not self.is_rented:
             return False
         self.is_rented = False
-        return True
+        return True                                                                      
 
 
 class ElectricVehicle(Vehicle):
